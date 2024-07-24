@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="receipt_price_details.OrderReceipt" t-inherit="point_of_sale.OrderReceipt" t-inherit-mode="extension"
+       owl="1">
+        <xpath expr="//span[@t-esc='props.formatCurrency(props.data.amount_total)']/.." position="before">
+            <div t-if="props.data.total_discount" class="pos-receipt-amount pos-receipt-amount-arabic"
+                             t-translation="off">
+                BEF.DISC/قبل الخصم
+                <span t-esc="props.formatCurrency(props.data.amount_total + props.data.total_discount)" class="pos-receipt-right-align"/>
+            </div>
+            <div t-if="props.data.total_discount" class="pos-receipt-amount pos-receipt-amount-arabic"
+                             t-translation="off">
+                DISCOUNT/الخصم
+                <span t-esc="props.formatCurrency(props.data.total_discount)" class="pos-receipt-right-align"/>
+            </div>
+            <t t-esc="console.log('2222222222',props.data.total_discount)"/>
+        </xpath>
+    </t>
+
+</templates>

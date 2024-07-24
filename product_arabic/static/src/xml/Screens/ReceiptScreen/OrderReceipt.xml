@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-inherit="point_of_sale.Orderline" t-inherit-mode="extension" owl="1">
+        <xpath expr="//span[@t-esc='line.productName']" position="after">
+            <span>
+                <t t-if="line.product_name_arabic">/
+                    <t t-esc="line.product_name_arabic"/>
+                </t>
+           </span>
+        </xpath>
+    </t>
+</templates>

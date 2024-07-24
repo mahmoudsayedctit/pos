@@ -1,0 +1,48 @@
+<odoo>
+    <data>
+<!--
+        <record id="pos_config_view_form_inherit" model="ir.ui.view">
+            <field name="name">pos.config.form.inherit.pos</field>
+            <field name="model">pos.config</field>
+            <field name="inherit_id" ref="rr_dinetakeaway.pos_config_view_form_inherit"/>
+            <field name="arch" type="xml">
+                <xpath expr="//div[@id='show_in_receipt']/div[@id='dine_takeaway_info']" position="after">
+                    <div id="company_info" class="col-12 col-lg-6 o_setting_box">
+                        <div class="o_setting_left_pane">
+                            <field name="show_company_info"/>
+                        </div>
+                        <div class="o_setting_right_pane">
+                            <label for="show_company_info"/>
+                            <div class="text-muted">
+                                Show Company Info In Receipt
+                            </div>
+                        </div>
+                    </div>
+                    <div id="show_order_num" class="col-12 col-lg-6 o_setting_box">
+                        <div class="o_setting_left_pane">
+                            <field name="show_order_num"/>
+                        </div>
+                        <div class="o_setting_right_pane">
+                            <label for="show_order_num"/>
+                            <div class="text-muted">
+                                Show Order Number In Receipt
+                            </div>
+                        </div>
+                    </div>
+                    <div id="show_inv_num" class="col-12 col-lg-6 o_setting_box">
+                        <div class="o_setting_left_pane">
+                            <field name="show_inv_num"/>
+                        </div>
+                        <div class="o_setting_right_pane">
+                            <label for="show_inv_num"/>
+                            <div class="text-muted">
+                                Show Invoice Number In Receipt
+                            </div>
+                        </div>
+                    </div>
+                </xpath>
+            </field>
+        </record>
+-->
+    </data>
+</odoo>

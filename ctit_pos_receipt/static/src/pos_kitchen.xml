@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="KitchenReceipt" t-inherit="point_of_sale.OrderChangeReceipt" t-inherit-mode="extension" owl="1">
+        <xpath expr="//div[@class='pos-receipt-order-data']/t[@t-esc='changes.name']" position="attributes">
+            <attribute name="style">font-size:16px !important;font-weight:bold !important;</attribute>
+        </xpath>
+        <xpath expr="//div[@class='pos-receipt-order-data']/t[@t-esc='changes.name']" position="after">
+            <t t-if="changes.paymentname">
+                <div>
+                  <span t-esc="changes.paymentname" class="text-center"/>
+              </div>
+            </t>
+        </xpath>
+        <xpath expr="//t[@t-if='changes.floor_name || changes.table_name']" position="after">
+            <t t-if="changes.trackingNumber">
+                <span t-esc="console.log('trackingNumber>>>',changes.trackingNumber)"/>
+                <div class="pos-receipt-title">
+                    <t t-esc='changes.trackingNumber'/>
+                </div>
+            </t>
+            <t t-if='changes.Client'>
+                <span t-esc="console.log('ClientName>>>',changes.Client)"/>
+                <div>Client
+                    <span t-esc='changes.Client' class="pos-receipt-right-align"/>
+                </div>
+            </t>
+        </xpath>
+    </t>
+
+</templates>

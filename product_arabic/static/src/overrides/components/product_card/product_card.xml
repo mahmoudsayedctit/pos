@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-inherit="point_of_sale.ProductCard" t-inherit-mode="extension" owl="1">
+        <xpath expr="//div[@class='overflow-hidden lh-sm fw-bolder product-name']" position="after">
+            <t t-if="ProductArName(props.productId)">
+                <t t-esc="ProductArName(props.productId)"/>
+            </t>
+        </xpath>
+    </t>
+</templates>

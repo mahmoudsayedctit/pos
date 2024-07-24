@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+
+<t t-name="EasyERPS_pos_auto_print_kitchen_receipt.ReceiptScreen" t-inherit="point_of_sale.ReceiptScreen"
+   t-inherit-mode="extension" owl="1">
+    <xpath expr="//div[hasclass('buttons')]" position="after">
+        <t t-if="this.pos.config.kitchen_print">
+            <t t-esc="console.log('is_printChanges',pos.get_order().is_printChanges())"/>
+            <div class="buttons" style="display: block !important;">
+                <div class="buttons my-3">
+                    <button class="button print btn btn-lg btn-secondary w-100 py-3"
+                            t-on-click="printReceiptAndKitchen">
+<!--            t-on-click="printReceiptAndKitchen"-->
+                        <i class="fa fa-print ms-2" t-ref="order-print-receipt-button"></i>
+                        Print Receipt and Kitchen
+                    </button>
+                </div>
+                <div class="buttons my-3">
+                    <button class="button print btn btn-lg btn-secondary w-100 py-3"
+                            t-on-click="PrintChanges">
+            <!--                    t-on-click="PrintChanges"-->
+                        <i class="fa fa-print ms-2" t-ref="order-print-receipt-button"></i>
+                        Print Kitchen Receipt
+                    </button>
+                </div>
+            </div>
+        </t>
+                    <!--            <t t-if="env.pos.config.kitchen_print and currentOrder.is_printChanges() and !is_changePrint"></t>-->
+    </xpath>
+
+</t>
+
+</templates>
