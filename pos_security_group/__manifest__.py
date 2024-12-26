@@ -20,6 +20,11 @@ Long description of module's purpose
 
     # any module necessary for this one to work correctly
     'depends': ['base','point_of_sale'],
+    'assets': {
+        'point_of_sale._assets_pos': [
+            '/pos_security_group/static/src/refund_button.xml',
+        ]
+    },
 
     # always loaded
     'data': [
