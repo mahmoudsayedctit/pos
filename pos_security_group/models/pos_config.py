@@ -15,3 +15,14 @@ class PosConfig(models.Model):
                 rec.show_refund_button = True
             else:
                 rec.show_refund_button = False
+
+
+
+class PosSession(models.Model):
+    _inherit = 'pos.session'
+
+
+    def post_closing_cash_details(self, counted_cash):
+        self = self.sudo()
+        res = super(PosSession,self).post_closing_cash_details(counted_cash=counted_cash)
+        return res
