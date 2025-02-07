@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="view_pos_session_bin_code_wizard" model="ir.ui.view">
+            <field name="name">pos.session.bin.code.wizard.form</field>
+            <field name="model">pos.session.bin.code.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Enter Bin Code">
+                    <group>
+                        <field name="pos_config_id" invisible="1"/>
+                        <field name="entered_bin_code" password="True"/>
+                    </group>
+                    <footer>
+                        <button name="confirm_bin_code" type="object" string="Confirm" class="oe_highlight"/>
+                        <button string="Cancel" class="oe_link" special="cancel"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+    </data>
+</odoo>
