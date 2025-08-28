@@ -21,12 +21,7 @@
             user.pos_config_ids.ids)]
         </field>
     </record>
-
-    <record id="sale_order_user_rule" model="ir.rule">
-        <field name="name">Sale Orders: Only see own records</field>
-        <field name="model_id" ref="sale.model_sale_order"/>
-        <field name="domain_force">['|',('user_id', '=', user.id),('create_uid', '=', user.id)]</field>
-    </record>
+    
 
 
 
