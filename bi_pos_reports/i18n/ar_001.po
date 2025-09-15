@@ -1,0 +1,1156 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* bi_pos_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20250606\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-30 09:41+0000\n"
+"PO-Revision-Date: 2025-09-01 10:12+0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 3.6\n"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span class=\"pull-right\" style=\"float:right;\">0.0</span>"
+msgstr "0"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span colspan=\"3\">Discount :</span>"
+msgstr "الخصم"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span colspan=\"3\">Gross Total:</span>"
+msgstr "الاجمالى الكلى"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span colspan=\"3\">Sales without Tax :</span>"
+msgstr "المبيعات بدون ضريبة"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span colspan=\"3\">Tax Amount :</span>"
+msgstr "قيمه الضريبة"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>Discount : </span>"
+msgstr "الخصم"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>End Date : </span>"
+msgstr "تاريخ الانتهاء"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>Gross Total : </span>"
+msgstr "الاجمالى اكلى "
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>Name : </span>"
+msgstr "الاسم"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>Report Date time :</span>"
+msgstr "التاريخ / الوقت "
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>Sales : </span>"
+msgstr "المبيعات"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>Start Date : </span>"
+msgstr "تاريخ البدء"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>Tax : </span>"
+msgstr "الضريبة"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "<span>Total : </span>"
+msgstr "الاجمالى"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+msgid "<strong>Total:</strong>"
+msgstr "الاجمالى"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Amount"
+msgstr "القيمة "
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+msgid "Amount w/o  Tax"
+msgstr "المبلغ بدون الضريبة"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_config__loc_summery
+#: model:ir.model.fields,field_description:bi_pos_reports.field_res_config_settings__loc_summery
+#, python-format
+msgid "Audit Report"
+msgstr "تقرير المراجعة"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Available qty"
+msgstr "الكمية المتوقره"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Back"
+msgstr "رجوع"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_payment_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_payment_xls
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_profit_loss_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_sale_summary_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_top_selling_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_x_report_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_z_report_wizard
+msgid "Cancel"
+msgstr "الغاء"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "Cancelled"
+msgstr "تم الالغاء"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields.selection,name:bi_pos_reports.selection__pos_top_selling_wizard__top_selling__categories
+msgid "Categories"
+msgstr "الفئات "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+#, python-format
+msgid "Category"
+msgstr "فئه"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#, python-format
+msgid "Category Summary"
+msgstr "ملخص الفئة"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Close"
+msgstr "اقفال"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+msgid "Close Bal:"
+msgstr "الرصيد الختامى"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+msgid "Closed"
+msgstr "تم الاغلاق"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_report_bi_pos_reports_report_closed_session
+msgid "Closed Session Point of Sale Details"
+msgstr "تفاصيل جلسة نقطة البيع المغلقة"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__company_id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات "
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+msgid "Cost Price"
+msgstr "سعر التكلفه"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_order_location__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_payment_wizard__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_profit_loss_wizard__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_category__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_journal__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_payment__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_sale_excel_report__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_x_report_wizard__create_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__create_uid
+msgid "Created by"
+msgstr "الانشاء بواسطة"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_order_location__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_payment_wizard__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_profit_loss_wizard__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_category__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_journal__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_payment__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_sale_excel_report__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_x_report_wizard__create_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__create_date
+msgid "Created on"
+msgstr "الانشاء في "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Current Session"
+msgstr "الجلسه الحاليه"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+msgid "Customer"
+msgstr "العيمل"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields.selection,name:bi_pos_reports.selection__pos_top_selling_wizard__top_selling__customers
+msgid "Customers"
+msgstr "العملاء "
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "Department Sales"
+msgstr "قسم المبيعات"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+msgid "Detailed Product Sales Details  From"
+msgstr "تفاصيل مبيعات المنتج المفصّلة من"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+msgid "Difference:"
+msgstr "الفرق "
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+msgid "Discount"
+msgstr "الخصم"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Discount :"
+msgstr "الخصم"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_order_location__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_payment_wizard__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_profit_loss_wizard__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_category__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_journal__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_payment__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_sale_excel_report__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_x_report_wizard__display_name
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__display_name
+msgid "Display Name"
+msgstr "نوع الخصم"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_payment_wizard__end_dt
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_profit_loss_wizard__end_dt
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__end_dt
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__end_dt
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+#, python-format
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "End Date:"
+msgstr "تاريخ الانتهاء"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_sale_excel_report__file_name
+msgid "Excel File"
+msgstr "ملف اكسيل "
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+msgid "Gross Profit/Loss"
+msgstr "الاجمالى الكلى"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Gross Total:"
+msgstr "الاجمالى الكلى"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_order_location__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_payment_wizard__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_profit_loss_wizard__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_category__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_journal__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_payment__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_sale_excel_report__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_x_report_wizard__id
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__id
+msgid "ID"
+msgstr "الهويه"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "Invoiced"
+msgstr "فاتورة"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Journal"
+msgstr "دفتر"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Journal Summary"
+msgstr "ملخص اليومية"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Journals"
+msgstr "الدفاتر"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_order_location__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_payment_wizard__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_profit_loss_wizard__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_category__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_journal__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_payment__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_sale_excel_report__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_x_report_wizard__write_uid
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_order_location__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_payment_wizard__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_profit_loss_wizard__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_category__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_journal__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_report_payment__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_sale_excel_report__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_x_report_wizard__write_date
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_order__location_id
+msgid "Location"
+msgstr "الموقع"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Location Summary"
+msgstr "ملخص الموقع"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Locations"
+msgstr "المواقع"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Logo"
+msgstr "الشعار"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#, python-format
+msgid "Month :"
+msgstr "الشهر"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Month:"
+msgstr "الشهر"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+#, python-format
+msgid "Name"
+msgstr "الاسم"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "New"
+msgstr "جديد"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__no_product
+msgid "Number of Products (Top)"
+msgstr "عدد المنتجات (الأعلى)"
+
+#. module: bi_pos_reports
+#: model:ir.actions.report,name:bi_pos_reports.action_x_report_print
+msgid "Ongoing Session Repor"
+msgstr "تقرير بدء الجلسه"
+
+#. module: bi_pos_reports
+#: model:ir.actions.act_window,name:bi_pos_reports.action_x_report
+#: model:ir.ui.menu,name:bi_pos_reports.x_report
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_x_report_wizard
+msgid "Ongoing Session Report"
+msgstr "تقرير بدء الجلسه"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__only_summary
+msgid "Only Summary"
+msgstr "ملخص فقط"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+msgid "Open Bal:"
+msgstr "الرصيد الافتتاحي:"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Opened"
+msgstr "مفتوح"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Opening Balance:"
+msgstr "الرصيد الافتتاحى"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "Order Date"
+msgstr "تاريخ الطلب"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "Order Report"
+msgstr "تقرير الطلبات"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "Order Summary"
+msgstr "ملخص الطلب"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_config__order_summery
+#: model:ir.model.fields,field_description:bi_pos_reports.field_res_config_settings__order_summery
+msgid "Order Summery"
+msgstr "ملخص الطلب"
+
+#. module: bi_pos_reports
+#: model:ir.ui.menu,name:bi_pos_reports.menu_report_parent
+msgid "Other Reports"
+msgstr "تقارير اخرى"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_order_location
+msgid "POS Order Locaton"
+msgstr "موقع طلب نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_report_bi_pos_reports_report_pos_payment
+msgid "POS Payment Report"
+msgstr "تقرير مدفوعات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_payment_wizard
+msgid "POS Payment Wizard"
+msgstr "معالج دفع نقاط البيع"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+msgid "POS Payments Details"
+msgstr "تفاصيل مدفوعات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+msgid "POS Products Details"
+msgstr "تفاصيل منتجات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_report_bi_pos_reports_report_profit_loss
+msgid "POS Profit Loss Report"
+msgstr "تقرير الأرباح والخسائر لنقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_profit_loss_wizard
+msgid "POS Profit Loss Wizard"
+msgstr "معالج الأرباح والخسائر لنقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_report_category
+msgid "POS Report Category"
+msgstr "تقرير فئات منتجات نقاط البيع "
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_report_journal
+msgid "POS Report Journal"
+msgstr "تقرير يوميات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_report_payment
+msgid "POS Report Payment"
+msgstr "تقرير مدفوعات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.bi_pos_reports
+msgid "POS Reports Configuration"
+msgstr "إعداد تقارير نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_report_bi_pos_reports_report_sales_summary
+msgid "POS Sale Summary Report"
+msgstr "تقرير ملخص مبيعات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_sale_summary_wizard
+msgid "POS Sale Summary Wizard"
+msgstr "معالج ملخص مبيعات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_x_report_wizard__pos_session_ids
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__pos_session_ids
+msgid "POS Session(s)"
+msgstr "جلسات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_report_bi_pos_reports_report_top_selling
+msgid "POS Top Selling Report"
+msgstr "تقرير أكثر المنتجات مبيعًا لنقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_top_selling_wizard
+msgid "POS Top Selling Wizard"
+msgstr "معالج أكثر المنتجات مبيعًا لنقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_x_report_wizard
+msgid "POS X Report Wizard"
+msgstr "التاريخ / الوقت "
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_z_report_wizard
+msgid "POS Z Report Wizard"
+msgstr "معالج تقرير Z لنقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_sale_excel_report
+msgid "POS sale excel Report"
+msgstr "تقرير مبيعات نقاط البيع Excel"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "Paid"
+msgstr "الدفع "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Payment Summary"
+msgstr "ملخص الدفعات"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_config__payment_summery
+#: model:ir.model.fields,field_description:bi_pos_reports.field_res_config_settings__payment_summery
+msgid "Payment Summery"
+msgstr "ملخص المدفوعات"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+msgid "Payments"
+msgstr "الدفعات "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Please Select Location."
+msgstr "من فضلك اختر موقع التخزين"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Please Select Session."
+msgstr "من فضلك اختر الجلسه "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Please fill End Date."
+msgstr "يرجى ملئ تاريخ الانتهاء "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Please fill Start Date."
+msgstr "يرجى ملئ تاريخ البدء"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "تهيئة نقطة البيع "
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_report_bi_pos_reports_report_open_session
+msgid "Point of Sale Details"
+msgstr "تفاصيل نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_order
+msgid "Point of Sale Orders"
+msgstr "طلبات نقطة البيع "
+
+#. module: bi_pos_reports
+#: model:ir.model,name:bi_pos_reports.model_pos_session
+msgid "Point of Sale Session"
+msgstr "جلسة نقطة البيع"
+
+#. module: bi_pos_reports
+#: model:ir.actions.act_window,name:bi_pos_reports.action_report_pos_payment
+#: model:ir.actions.report,name:bi_pos_reports.action_pos_payment_report
+#: model:ir.ui.menu,name:bi_pos_reports.menu_pos_payment_report
+msgid "Pos Payment Report"
+msgstr "تقرير مدفوعات نقاط البيع"
+
+#. module: bi_pos_reports
+#: model:ir.actions.act_window,name:bi_pos_reports.action_report_profit_loss
+#: model:ir.actions.report,name:bi_pos_reports.action_profit_loss_report
+#: model:ir.ui.menu,name:bi_pos_reports.menu_profit_loss_report
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+msgid "Pos Profit-Loss Report"
+msgstr "تقرير الأرباح والخسائر لنقاط البيع"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "Posted"
+msgstr "مثبت"
+
+#. module: bi_pos_reports
+#: model:ir.actions.act_window,name:bi_pos_reports.action_z_report
+#: model:ir.actions.report,name:bi_pos_reports.action_z_report_print
+#: model:ir.ui.menu,name:bi_pos_reports.z_report_1
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_z_report_wizard
+msgid "Posted Session Report"
+msgstr "تقرير الجلسة المثبتة"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_profit_loss_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_sale_summary_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_top_selling_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_x_report_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_z_report_wizard
+#, python-format
+msgid "Print"
+msgstr "طباعه"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_payment_wizard
+msgid "Print PDF"
+msgstr "طباعه PDF"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_payment_wizard
+msgid "Print XLS"
+msgstr "طباعه اكسيل"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Product"
+msgstr "المنتج"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_config__product_categ_summery
+#: model:ir.model.fields,field_description:bi_pos_reports.field_res_config_settings__product_categ_summery
+msgid "Product Category Summery"
+msgstr "ملخص فئة المنتج"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+msgid "Product Name"
+msgstr "اسم المنتج"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Product Summary"
+msgstr "ملخص المنتج"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_config__product_summery
+#: model:ir.model.fields,field_description:bi_pos_reports.field_res_config_settings__product_summery
+msgid "Product Summery"
+msgstr "ملخص المنتج"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields.selection,name:bi_pos_reports.selection__pos_top_selling_wizard__top_selling__products
+msgid "Products"
+msgstr "المنتجات "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+#, python-format
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+msgid "Report Date time"
+msgstr "تاريخ ووقت التقرير"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Report Date:"
+msgstr "تاريخ التقاير"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Report Time :"
+msgstr "وقت التقاير"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__report_type
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__report_type
+#: model:ir.model.fields,field_description:bi_pos_reports.field_x_report_wizard__report_type
+#: model:ir.model.fields,field_description:bi_pos_reports.field_z_report_wizard__report_type
+msgid "Report Type"
+msgstr "نوع التقرير"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__res_user_ids
+msgid "Res User"
+msgstr "المستخدم"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Returns :"
+msgstr "المرتجع"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_sale_excel_report__excel_file
+msgid "Sales Daily Excel Report"
+msgstr "تقرير المبيعات اليومي Excel"
+
+#. module: bi_pos_reports
+#: model:ir.actions.act_window,name:bi_pos_reports.action_report_sale_summary
+#: model:ir.actions.report,name:bi_pos_reports.action_sales_summary_report
+#: model:ir.ui.menu,name:bi_pos_reports.menu_report_sale_summary
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_payment_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_payment_xls
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_profit_loss_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_sale_summary_wizard
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.view_pos_top_selling_wizard
+msgid "Sales Summary"
+msgstr "ملخص المبيعات"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Sales without Tax :"
+msgstr "المبيعات بدون ضريبة"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+msgid "Sales:"
+msgstr "المبيعات"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Salesperson:"
+msgstr "مندوب المبيعات:"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Salespersons"
+msgstr "مندوبي المبيعات"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Select Session"
+msgstr "اختر الجلسة"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "Select State"
+msgstr "اختر الولاية"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Select Stock Locations"
+msgstr "اختر مواقع المخزون"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Served by"
+msgstr "تمت الخدمة بواسطة"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Session Summary"
+msgstr "ملخص الجلسة "
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Session(s) :"
+msgstr "الجلسات"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Sessions"
+msgstr "جلسه"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Sold qty"
+msgstr "الكمية المباعة"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_payment_wizard__start_dt
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_profit_loss_wizard__start_dt
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_sale_summary_wizard__start_dt
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__start_dt
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+#, python-format
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Start Date:"
+msgstr "تاريخ البدء"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "State"
+msgstr "الولاية"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#, python-format
+msgid "States"
+msgstr "الولايات"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Status:"
+msgstr "الحالة:"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#, python-format
+msgid "Stock Locations"
+msgstr "مواقع المخزون"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_sales_summary
+#, python-format
+msgid "Summary"
+msgstr "ملخص"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_closed_session
+msgid "Tax :"
+msgstr "الضريبة"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_open_session
+msgid "Tax Amount :"
+msgstr "قيمه الضريبة"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+msgid "Taxes"
+msgstr "الضرائب "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Tel:"
+msgstr "الهاتف "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#, python-format
+msgid "To"
+msgstr "الى:"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+msgid "Top Categories"
+msgstr "أفضل الفئات"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+msgid "Top Customers"
+msgstr "أفضل العملاء"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+msgid "Top Products"
+msgstr "أفضل المنتجات"
+
+#. module: bi_pos_reports
+#: model:ir.model.fields,field_description:bi_pos_reports.field_pos_top_selling_wizard__top_selling
+msgid "Top Selling"
+msgstr "الأكثر مبيعا"
+
+#. module: bi_pos_reports
+#: model:ir.ui.menu,name:bi_pos_reports.menu_report_top_selling
+msgid "Top Selling Customer/Product Report"
+msgstr "تقرير العميل / المنتج الأكثر مبيعًا"
+
+#. module: bi_pos_reports
+#: model:ir.actions.act_window,name:bi_pos_reports.action_report_top_selling
+#: model:ir.actions.report,name:bi_pos_reports.action_top_selling_report
+msgid "Top Selling Customer/Product/Category"
+msgstr "العميل / المنتج / الفئة الأكثر مبيعًا"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+#, python-format
+msgid "Total"
+msgstr "الاجمالى الكلى"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+msgid "Total Selling"
+msgstr "اجمالى المبيعات "
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#, python-format
+msgid "Total Summary"
+msgstr "الاجمالى"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "Total:"
+msgstr "الاجمالى"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_top_selling
+msgid "Unit"
+msgstr "الوحده"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_profit_loss
+msgid "Unit Price"
+msgstr "سعر الوحده"
+
+#. module: bi_pos_reports
+#. odoo-javascript
+#: code:addons/bi_pos_reports/static/src/xml/AuditReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/CategoryReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/OrderReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/PaymentReport.xml:0
+#: code:addons/bi_pos_reports/static/src/xml/ProductReport.xml:0
+#, python-format
+msgid "VAT:"
+msgstr "ضريبة القيمة المضافة:"
+
+#. module: bi_pos_reports
+#: model_terms:ir.ui.view,arch_db:bi_pos_reports.report_pos_payment
+msgid "to"
+msgstr "الى:"
