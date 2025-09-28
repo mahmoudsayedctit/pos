@@ -1,3 +1,7 @@
+# Copyright © 2018 Garazd Creation (https://garazd.biz)
+# @author: Yurii Razumovskyi (support@garazd.biz)
+# License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html).
+
 {
     'name': 'Restriction of POS User',
     'version': '17.0.1.0.0',
@@ -7,11 +11,9 @@
     'images': ['static/description/banner.png', 'static/description/icon.png'],
     'depends': [
         'point_of_sale',
-        'bi_branch_pos',
     ],
     'data': [
         'security/pos_user_restrict_security.xml',
-        # 'security/ir.model.access.csv',
         'views/res_users_views.xml',
     ],
     'demo': [
