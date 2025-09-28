@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Tree View -->
+    <record id="provider_view_tree" model="ir.ui.view">
+        <field name="name">provider.tree</field>
+        <field name="model">pos.provider</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="partner_id"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="provider_view_form" model="ir.ui.view">
+        <field name="name">provider.form</field>
+        <field name="model">pos.provider</field>
+        <field name="arch" type="xml">
+            <form string="Provider">
+                <sheet>
+                    <group>
+                        <field name="partner_id"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="provider_view_action" model="ir.actions.act_window">
+        <field name="name">Providers</field>
+        <field name="res_model">pos.provider</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menu -->
+    <menuitem id="provider_menu_item"
+              name="Providers"
+              parent="point_of_sale.menu_point_config_product"
+              action="provider_view_action"
+              sequence="10"/>
+</odoo>
