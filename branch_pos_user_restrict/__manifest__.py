@@ -3,7 +3,7 @@
     'version': '17.0.1.0.0',
     'category': 'Point of Sale',
     'author': 'CTIT, M7HAM6D',
-    'summary': 'Only allowed points of sale for POS users',
+    'summary': 'Only allowed points of sale for POS users (Branch)',
     'depends': [
         'point_of_sale',
         'bi_branch_pos',
