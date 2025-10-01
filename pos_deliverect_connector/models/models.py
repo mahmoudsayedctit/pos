@@ -22,7 +22,7 @@ def get_access_token():
     response = requests.post(TOKEN_URL, json=payload, headers=headers)
     if response.status_code == 200:
         token = response.json().get("access_token")
-        print("✅ Access token retrieved.")
+        print("✅ Access token retrieved.",response.json())
         return token
     else:
         print("❌ Failed to get access token:", response.status_code, response.text)

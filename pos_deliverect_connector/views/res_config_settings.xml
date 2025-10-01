@@ -1,0 +1,46 @@
+<odoo>
+    <data>
+        <record id="pos_config_view_form_inherit_pos_res" model="ir.ui.view">
+            <field name="name">pos.config.form.inherit.pos</field>
+            <field name="model">res.config.settings</field>
+            <field name="inherit_id" ref="point_of_sale.res_config_settings_view_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//block[@id='pos_interface_section']" position="after">
+                    <block id="deliverect_section" title="Deliverect Connector">
+                        <setting id="deliver_client_id">
+                            <field name="deliver_client_id" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_client_secret">
+                            <field name="deliver_client_secret" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_account_id">
+                            <field name="deliver_account_id" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_location_id">
+                            <field name="deliver_location_id" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_channel_link_id">
+                            <field name="deliver_channel_link_id" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_channel_scope">
+                            <field name="deliver_channel_scope" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_expire_period">
+                            <field name="deliver_expire_period" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_last_token_date">
+                            <field name="deliver_last_token_date" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_expire_date">
+                            <field name="deliver_expire_date" class="oe_inline"/>
+                        </setting>
+                        <setting id="deliver_token">
+                            <field name="deliver_token" class="oe_inline"/>
+                        </setting>
+                    </block>
+                </xpath>
+
+            </field>
+        </record>
+    </data>
+</odoo>
